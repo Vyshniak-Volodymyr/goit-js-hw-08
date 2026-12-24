@@ -1,0 +1,59 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 8px;
+  background-color: #ffffff;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  max-width: 1128px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.gallery-item {
+  width: min(100%, 360px);
+}
+
+.gallery-link {
+  display: block;
+  cursor: pointer;
+}
+
+.gallery-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 5;
+  object-fit: cover;
+  transform-origin: center;
+}
+
+.gallery-image:hover {
+  transform: scale(1.044444, 1.04);
+}
+
+.basicLightbox {
+  height: 100dvh;
+  background-color: rgba(46, 47, 66, 0.8);
+}
+
+.basicLightbox--img .basicLightbox__placeholder {
+  max-width: min(1112px, 95%);
+  max-height: min(640px, 95%);
+}
+
+.basicLightbox--img .basicLightbox__placeholder > img:only-child {
+  max-width: 100%;
+  max-height: 100%;
+  pointer-events: auto;
+}
